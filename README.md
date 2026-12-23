@@ -6,7 +6,7 @@ I build web, iOS and Android apps from one Angular codebase. When the web layer 
 
 Since August 2023 I have worked remotely at MaktApp on [Fatora](https://fatora.io), an invoicing, payments and point-of-sale app for merchants, in Arabic and English, with 50K+ downloads on [Google Play](https://play.google.com/store/apps/details?id=io.fatora.fatora) and a release on the [App Store](https://apps.apple.com/us/app/fatora-invoice-pos-store/id1364633643).
 
-[Portfolio](https://mahmoudalmoukhtar.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/mahmoud-al-moukhtar-a00604229/) · [Email](mailto:mahmoudmk.tech@gmail.com)
+[Portfolio](https://mahmoudalmoukhtar.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/mahmoud-al-mokhtar-a00604229/) · [Email](mailto:mahmoudmk.tech@gmail.com)
 
 ## Selected work
 
