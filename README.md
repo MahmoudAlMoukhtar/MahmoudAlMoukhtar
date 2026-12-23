@@ -1,65 +1,38 @@
-<div align="center">
+# Mahmoud Al Mokhtar
 
-# Mahmoud Al Moukhtar
+**Front-end and mobile engineer: Angular, TypeScript, Ionic, Capacitor**
 
-### Front-End & Mobile Developer
+I build web, iOS and Android apps from one Angular codebase. When the web layer can't reach the hardware, I write the native side too: card terminals, receipt printers, print dialogs.
 
-**Angular · TypeScript · Ionic · Capacitor**
+Since August 2023 I have worked remotely at MaktApp on [Fatora](https://fatora.io), an invoicing, payments and point-of-sale app for merchants, in Arabic and English, with 50K+ downloads on [Google Play](https://play.google.com/store/apps/details?id=io.fatora.fatora) and a release on the [App Store](https://apps.apple.com/us/app/fatora-invoice-pos-store/id1364633643).
 
-Building reliable web and cross-platform mobile experiences for real-world products.
-
-[Website](https://mahmoudalmoukhtar.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/mahmoud-al-moukhtar) · [Email](mailto:mahmoudmk.tech@gmail.com)
-
-</div>
-
----
-
-## About
-
-Front-End Developer with **3+ years of experience** building web and cross-platform mobile applications. I work primarily with Angular, TypeScript, Ionic, and Capacitor, contributing across frontend architecture, responsive user interfaces, REST API integrations, state management, and mobile release workflows.
-
-Currently contributing to **Fatora**, a fintech and merchant platform serving the Qatar and Saudi Arabia markets.
-
-I care about maintainable code, thoughtful user experiences, and building products that work well in both **Arabic (RTL)** and English.
-
-## Core expertise
-
-- **Frontend:** Angular, TypeScript, JavaScript, HTML5, CSS3, SCSS, responsive UI
-- **State & data:** RxJS, NgRx, REST API integration
-- **Cross-platform mobile:** Ionic, Capacitor, Android and iOS builds and releases
-- **Native integrations:** Custom Capacitor plugins, printing, notifications, camera and file workflows
-- **Delivery:** Git, Azure DevOps (TFS), mobile release workflows, technical documentation
+[Portfolio](https://mahmoudalmoukhtar.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/mahmoud-al-moukhtar-a00604229/) · [Email](mailto:mahmoudmk.tech@gmail.com)
 
 ## Selected work
 
-### Fatora — Fintech, invoicing & POS
-Contributing to the web and cross-platform mobile application for a merchant platform serving Qatar and Saudi Arabia. Work includes frontend feature development, API integrations, Arabic/English experiences, POS integration, native capabilities, and mobile releases.
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**capacitor-html-print**](https://github.com/MahmoudAlMoukhtar/capacitor-html-print)<br>Open source, MIT | Prints HTML, web pages and PDFs through the system print dialog. One API and one set of error codes on Android and iOS, with a test that keeps the TypeScript, Java and Swift sides in step. The iOS print flow has not run on a device yet. | TypeScript, Java, Swift, GitHub Actions |
+| [**Card payment plugin**](https://github.com/MahmoudAlMoukhtar/case-studies/blob/main/capacitor-card-payment-plugin.md)<br>Case study | Lets a hybrid cashier app take card payments over USB. Tested on the real card terminal. | Capacitor, TypeScript, Java |
+| [**Thermal printer plugin**](https://github.com/MahmoudAlMoukhtar/case-studies/blob/main/capacitor-thermal-printer-plugin.md)<br>Case study | Prints receipts on USB printers, with an Arabic mode. Tested on the real terminal setup. | Capacitor, TypeScript, Java |
+| [**Web POS to card terminal bridge**](https://github.com/MahmoudAlMoukhtar/case-studies/blob/main/web-pos-card-terminal-bridge.md)<br>Case study, MVP | Lets a browser-based point of sale use a card terminal, designed so a payment is never sent twice: idempotency keys, a crash-safe journal and 66 hardware-free tests. Tested end to end on a simulator so far. | Java 21, Windows |
 
-[Google Play](https://play.google.com/store/apps/details?id=io.fatora.fatora) · [App Store](https://apps.apple.com/us/app/fatora-invoice-pos-store/id1364633643#information) · [Fatora website](https://fatora.io)
+Each page says what was tested, where, and what is still open.
 
-*Project details are shared at a high level; proprietary source code and confidential information are not published.*
+## What I work with
 
-## Technology
+- **Front end:** Angular, TypeScript, RxJS, NgRx, SCSS, Tailwind CSS
+- **Mobile:** Ionic, Capacitor, custom native plugins, App Store and Google Play releases
+- **Native and integrations:** Java for Android, USB and Bluetooth devices, REST APIs
+- **Delivery:** Git, GitHub Actions, Azure DevOps
+- **Localisation:** Arabic and English interfaces, right-to-left layouts
 
-<p>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" alt="Angular" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat&logo=ionic&logoColor=white" alt="Ionic" />
-  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat&logo=capacitor&logoColor=white" alt="Capacitor" />
-  <img src="https://img.shields.io/badge/RxJS-B7178C?style=flat&logo=reactivex&logoColor=white" alt="RxJS" />
-  <img src="https://img.shields.io/badge/NgRx-BA2BD2?style=flat&logo=ngrx&logoColor=white" alt="NgRx" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/iOS-000000?style=flat&logo=apple&logoColor=white" alt="iOS" />
-</p>
+## Why most of my code is private
 
-## Contact
+My day-to-day work lives in my employer's private Azure DevOps repositories, so this profile shows only part of it. The [case studies](https://github.com/MahmoudAlMoukhtar/case-studies) cover the problems, decisions and tests I can share.
 
-- **Email:** [mahmoudmk.tech@gmail.com](mailto:mahmoudmk.tech@gmail.com)
-- **LinkedIn:** [mahmoud-al-moukhtar](https://linkedin.com/in/mahmoud-al-moukhtar)
-- **Website:** [mahmoudmk.tech](https://mahmoudalmoukhtar.github.io/portfolio/)
+## Working together
 
-<div align="center">
+I'm based in Damascus (UTC+3), one to two hours ahead of Central Europe, and open to full-time roles with European teams. I speak Arabic natively and read, write and document in English at work.
 
-*Open to discussing frontend engineering, cross-platform mobile development, and product collaboration.*
-
-</div>
+The quickest way to reach me is [email](mailto:mahmoudmk.tech@gmail.com).
