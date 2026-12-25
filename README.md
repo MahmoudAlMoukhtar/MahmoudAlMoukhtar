@@ -19,6 +19,10 @@ Since August 2023 I have worked remotely at MaktApp on [Fatora](https://fatora.i
 
 Each page says what was tested, where, and what is still open.
 
+## Open source contributions
+
+- [**text-to-speech plugin for Capacitor**](https://github.com/capacitor-community/text-to-speech/pull/172): fixed an Android memory leak where destroyed Activities stayed in memory. Released in [9.0.1](https://github.com/capacitor-community/text-to-speech/releases/tag/v9.0.1). The plugin gets about 200K npm downloads a week.
+
 ## What I work with
 
 - **Front end:** Angular, TypeScript, RxJS, NgRx, SCSS, Tailwind CSS
