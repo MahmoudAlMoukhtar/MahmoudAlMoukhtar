@@ -37,6 +37,6 @@ My day-to-day work lives in my employer's private Azure DevOps repositories, so 
 
 ## Working together
 
-I'm based in Damascus (UTC+3), one to two hours ahead of Central Europe, and open to full-time roles with European teams. I speak Arabic natively and read, write and document in English at work.
+I'm based in Damascus (UTC+3), one to two hours ahead of Central Europe, and open to full-time roles with European teams, remotely or after relocating. I speak Arabic natively and read, write and document in English at work.
 
 The quickest way to reach me is [email](mailto:mahmoudmk.tech@gmail.com).
